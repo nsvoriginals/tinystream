@@ -1,0 +1,82 @@
+# =========================
+# Rust / Cargo
+# =========================
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# ^ Keep Cargo.lock for binaries, ignore for libraries if you prefer:
+#! Cargo.lock
+
+# =========================
+# Build artifacts
+# =========================
+*.rlib
+*.rmeta
+*.d
+*.profraw
+*.profdata
+
+# =========================
+# Logs & temp files
+# =========================
+*.log
+*.tmp
+*.temp
+
+# =========================
+# IDEs & Editors
+# =========================
+
+# VS Code
+.vscode/
+
+# JetBrains (CLion, IntelliJ, etc.)
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+\#*\#
+.\#*
+
+# =========================
+# OS-generated files
+# =========================
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# =========================
+# Environment / secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Testing / coverage
+# =========================
+coverage/
+*.gcda
+*.gcno
+*.gcov
+
+# =========================
+# Misc
+# =========================
+*.bak
+*.old
+*.orig
